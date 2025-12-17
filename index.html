@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 21</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 21: No Restaurante Típico 🇮🇹<br>(Al Ristorante Tipico)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Benvenuto/a al Modulo 3!</em> Começamos nossa jornada rumo ao nível B1 em um dos lugares mais amados da Itália: o restaurante. Fazer pedidos, oferecer algo a alguém ou perguntar o que o garçom recomenda são situações muito comuns. Para fazer isso de forma natural, vamos aprender a usar os <strong>pronomes indiretos (mi, ti, gli...)</strong>. Eles nos ajudam a indicar "a quem" a ação se dirige, tornando a comunicação mais fluida e elegante. Ao final desta aula, você se sentirá muito mais à vontade para interagir em um restaurante ou em qualquer situação que envolva ofertas e pedidos. <em>Allora, sei pronto/a per ordinare?</em> (Então, você está pronto/a para fazer o pedido?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: No Restaurante</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Il ristorante</strong> <button class="audio-link" onclick="playAudio('Il ristorante')">🔊</button></td>
+    <td>O restaurante<br><span class="ipa">/il ri.stoˈran.te/</span><br><span class="pronuncia-guia">(Il ris-to-RÁN-te)</span></td>
+    <td><strong>L'antipasto</strong> <button class="audio-link" onclick="playAudio('L\'antipasto')">🔊</button></td>
+    <td>A entrada<br><span class="ipa">/lan.tiˈpa.sto/</span><br><span class="pronuncia-guia">(Lan-ti-PÁS-to)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il cameriere / La cameriera</strong> <button class="audio-link" onclick="playAudio('Il cameriere')">🔊</button></td>
+    <td>O garçom / A garçonete<br><span class="ipa">/il ka.meˈrjɛ.re/</span><br><span class="pronuncia-guia">(Il ca-me-RIÉ-re)</span></td>
+    <td><strong>Il primo (piatto)</strong> <button class="audio-link" onclick="playAudio('Il primo piatto')">🔊</button></td>
+    <td>O primeiro prato (massa, risoto)<br><span class="ipa">/il ˈpri.mo ˈpjat.to/</span><br><span class="pronuncia-guia">(Il PRÍ-mo PIÁT-to)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il menù / La lista</strong> <button class="audio-link" onclick="playAudio('Il menù')">🔊</button></td>
+    <td>O cardápio / O menu<br><span class="ipa">/il meˈnu/, /la ˈli.sta/</span><br><span class="pronuncia-guia">(Il me-NÚ / La LÍS-ta)</span></td>
+    <td><strong>Il secondo (piatto)</strong> <button class="audio-link" onclick="playAudio('Il secondo piatto')">🔊</button></td>
+    <td>O segundo prato (carne, peixe)<br><span class="ipa">/il seˈkon.do ˈpjat.to/</span><br><span class="pronuncia-guia">(Il se-CÔN-do PIÁT-to)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Ordinare</strong> <button class="audio-link" onclick="playAudio('Ordinare')">🔊</button></td>
+    <td>Pedir, Encomendar<br><span class="ipa">/or.diˈna.re/</span><br><span class="pronuncia-guia">(Or-di-NÁ-re)</span></td>
+    <td><strong>Il contorno</strong> <button class="audio-link" onclick="playAudio('Il contorno')">🔊</button></td>
+    <td>O acompanhamento<br><span class="ipa">/il konˈtor.no/</span><br><span class="pronuncia-guia">(Il con-TÓR-no)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il tavolo</strong> <button class="audio-link" onclick="playAudio('Il tavolo')">🔊</button></td>
+    <td>A mesa<br><span class="ipa">/il ˈta.vo.lo/</span><br><span class="pronuncia-guia">(Il TÁ-vo-lo)</span></td>
+    <td><strong>Il dolce</strong> <button class="audio-link" onclick="playAudio('Il dolce')">🔊</button></td>
+    <td>A sobremesa<br><span class="ipa">/il ˈdol.tʃe/</span><br><span class="pronuncia-guia">(Il DÓL-tche)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Prenotare</strong> <button class="audio-link" onclick="playAudio('Prenotare')">🔊</button></td>
+    <td>Reservar<br><span class="ipa">/pre.noˈta.re/</span><br><span class="pronuncia-guia">(Pre-no-TÁ-re)</span></td>
+    <td><strong>Il coperto</strong> <button class="audio-link" onclick="playAudio('Il coperto')">🔊</button></td>
+    <td>A taxa de serviço/mesa<br><span class="ipa">/il koˈpɛr.to/</span><br><span class="pronuncia-guia">(Il co-PÉR-to)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il conto</strong> <button class="audio-link" onclick="playAudio('Il conto')">🔊</button></td>
+    <td>A conta<br><span class="ipa">/il ˈkon.to/</span><br><span class="pronuncia-guia">(Il CÔN-to)</span></td>
+    <td><strong>La mancia</strong> <button class="audio-link" onclick="playAudio('La mancia')">🔊</button></td>
+    <td>A gorjeta<br><span class="ipa">/la ˈman.tʃa/</span><br><span class="pronuncia-guia">(La MÁN-tcha)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il piatto del giorno</strong> <button class="audio-link" onclick="playAudio('Il piatto del giorno')">🔊</button></td>
+    <td>O prato do dia<br><span class="ipa">/il ˈpjat.to del ˈdʒor.no/</span><br><span class="pronuncia-guia">(Il PIÁT-to del DJÓR-no)</span></td>
+    <td><strong>Offrire</strong> <button class="audio-link" onclick="playAudio('Offrire')">🔊</button></td>
+    <td>Oferecer<br><span class="ipa">/ofˈfri.re/</span><br><span class="pronuncia-guia">(Of-FRÍ-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Consigliare</strong> <button class="audio-link" onclick="playAudio('Consigliare')">🔊</button></td>
+    <td>Aconselhar, Recomendar<br><span class="ipa">/kon.siʎˈʎa.re/</span><br><span class="pronuncia-guia">(Con-si-LHIÁ-re)</span></td>
+    <td><strong>Portare</strong> <button class="audio-link" onclick="playAudio('Portare')">🔊</button></td>
+    <td>Trazer<br><span class="ipa">/porˈta.re/</span><br><span class="pronuncia-guia">(Por-TÁ-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Scegliere</strong> <button class="audio-link" onclick="playAudio('Scegliere')">🔊</button></td>
+    <td>Escolher<br><span class="ipa">/ˈʃeʎ.ʎe.re/</span><br><span class="pronuncia-guia">(SHÉ-lhe-re)</span></td>
+    <td><strong>Assaggiare</strong> <button class="audio-link" onclick="playAudio('Assaggiare')">🔊</button></td>
+    <td>Provar, Experimentar<br><span class="ipa">/as.sadˈdʒa.re/</span><br><span class="pronuncia-guia">(As-sa-DJÁ-re)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 I Pronomi Indiretti (Os Pronomes Indiretos)</h4>
+  <p>Enquanto os pronomes diretos (<em>lo, la, li, le</em>) substituem o objeto direto (quem/o quê?), os pronomes indiretos substituem o objeto indireto, que geralmente responde à pergunta <strong>"a quem?"</strong> ou <strong>"para quem?"</strong>.</p>
+  <p>Eles são essenciais para verbos como <em>parlare <strong>a</strong> qualcuno, telefonare <strong>a</strong> qualcuno, offrire qualcosa <strong>a</strong> qualcuno, piacere <strong>a</strong> qualcuno</em>.</p>
+  
+  <h4>Formas e Posição</h4>
+  <p>Assim como os pronomes diretos, os indiretos também vêm <strong>antes</strong> do verbo conjugado.</p>
+   <table>
+    <tr><th>Pronome</th><th>Tradução</th><th>Exemplo + Áudio</th></tr>
+    <tr><td><strong>mi</strong></td><td>a mim, para mim</td><td>Il cameriere <strong>mi</strong> porta il menù. <button class="audio-link" onclick="playAudio('Il cameriere mi porta il menù.')">🔊</button> (O garçom me traz o cardápio.)</td></tr>
+    <tr><td><strong>ti</strong></td><td>a ti, para ti</td><td>Cosa <strong>ti</strong> posso offrire? <button class="audio-link" onclick="playAudio('Cosa ti posso offrire?')">🔊</button> (O que posso te oferecer?)</td></tr>
+    <tr><td><strong>gli</strong></td><td>a ele, para ele</td><td><strong>Gli</strong> telefono domani. <button class="audio-link" onclick="playAudio('Gli telefono domani.')">🔊</button> (Eu telefono para ele amanhã.)</td></tr>
+    <tr><td><strong>le</strong></td><td>a ela, para ela / ao(à) senhor(a) (formal)</td><td>Cosa <strong>Le</strong> consiglio? <button class="audio-link" onclick="playAudio('Cosa Le consiglio?')">🔊</button> (O que eu recomendo para a senhora?)</td></tr>
+    <tr><td><strong>ci</strong></td><td>a nós, para nós</td><td>Il cuoco <strong>ci</strong> prepara un piatto speciale. <button class="audio-link" onclick="playAudio('Il cuoco ci prepara un piatto speciale.')">🔊</button> (O chef nos prepara um prato especial.)</td></tr>
+    <tr><td><strong>vi</strong></td><td>a vós, para vós</td><td>Cosa <strong>vi</strong> porto da bere? <button class="audio-link" onclick="playAudio('Cosa vi porto da bere?')">🔊</button> (O que trago para vocês beberem?)</td></tr>
+    <tr><td><strong>gli / (loro)</strong></td><td>a eles, para eles</td><td><strong>Gli</strong> spiego il menù. / Spiego <strong>loro</strong> il menù. <button class="audio-link" onclick="playAudio('Gli spiego il menù. Spiego loro il menù.')">🔊</button> (Eu explico o cardápio para eles.)</td></tr>
+  </table>
+   <p><strong>Atenção a "Loro":</strong> A forma <strong>loro</strong> é a única que vem <strong>depois</strong> do verbo. No italiano moderno falado, é muito mais comum usar <strong>gli</strong> também para o plural "a eles/elas".</p>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Buonasera, avete prenotato? <button class="audio-link" onclick="playAudio('Buonasera, avete prenotato?')">🔊</button></td><td><span class="ipa">/bwɔ.naˈse.ra aˈve.te pre.noˈta.to/</span><br><span class="pronuncia-guia">(Buo-na-SÊ-ra, a-VÊ-te pre-no-TÁ-to?)</span></td><td>Boa noite, os senhores têm reserva?</td></tr>
+    <tr><td>2. Sì, ho prenotato un tavolo per due. <button class="audio-link" onclick="playAudio('Sì, ho prenotato un tavolo per due.')">🔊</button></td><td><span class="ipa">/ˈsi ɔ pre.noˈta.to un ˈta.vo.lo per ˈdu.e/</span><br><span class="pronuncia-guia">(Sì, ó pre-no-TÁ-to un TÁ-vo-lo per DÚ-e)</span></td><td>Sim, reservei uma mesa para dois.</td></tr>
+    <tr><td>3. Cameriere, ci può portare il menù, per favore? <button class="audio-link" onclick="playAudio('Cameriere, ci può portare il menù, per favore?')">🔊</button></td><td><span class="ipa">/ka.meˈrjɛ.re tʃi ˈpwɔ porˈta.re il meˈnu per faˈvo.re/</span><br><span class="pronuncia-guia">(Ca-me-RIÉ-re, tchi puó por-TÁ-re il me-NÚ, per fa-VÔ-re?)</span></td><td>Garçom, pode nos trazer o cardápio, por favor?</td></tr>
+    <tr><td>4. Certo, ve lo porto subito. <button class="audio-link" onclick="playAudio('Certo, ve lo porto subito.')">🔊</button></td><td><span class="ipa">/ˈtʃɛ.to ve lo ˈpɔr.to ˈsu.bi.to/</span><br><span class="pronuncia-guia">(TCHÉR-to, ve lo PÓR-to SÚ-bi-to)</span></td><td>Claro, o trago para vocês imediatamente.</td></tr>
+    <tr><td>5. Cosa mi consiglia come antipasto? <button class="audio-link" onclick="playAudio('Cosa mi consiglia come antipasto?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za mi konˈsiʎ.ʎa ˈko.me an.tiˈpa.sto/</span><br><span class="pronuncia-guia">(CÓ-za mi con-SÍ-lha CÔ-me an-ti-PÁS-to?)</span></td><td>O que o senhor me recomenda como entrada?</td></tr>
+    <tr><td>6. Le consiglio il nostro tagliere di salumi. <button class="audio-link" onclick="playAudio('Le consiglio il nostro tagliere di salumi.')">🔊</button></td><td><span class="ipa">/le konˈsiʎ.ʎo il ˈnɔ.stro taʎˈʎɛ.re di saˈlu.mi/</span><br><span class="pronuncia-guia">(Le con-SÍ-lho il NÓS-tro ta-LHIÉ-re di sa-LÚ-mi)</span></td><td>Recomendo à senhora nossa tábua de frios.</td></tr>
+    <tr><td>7. A mio marito non piace il formaggio. <button class="audio-link" onclick="playAudio('A mio marito non piace il formaggio.')">🔊</button></td><td><span class="ipa">/a ˈmi.o maˈri.to non ˈpja.tʃe il forˈmad.dʒo/</span><br><span class="pronuncia-guia">(A MÍ-o ma-RÍ-to non PIÁ-tche il for-MÁ-djo)</span></td><td>Meu marido não gosta de queijo.</td></tr>
+    <tr><td>8. Allora gli posso portare delle bruschette. <button class="audio-link" onclick="playAudio('Allora gli posso portare delle bruschette.')">🔊</button></td><td><span class="ipa">/alˈlo.ra ʎi ˈpɔs.so porˈta.re ˈdel.le bruˈsket.te/</span><br><span class="pronuncia-guia">(Al-LÔ-ra lhi PÓS-so por-TÁ-re DÉL-le brus-KÉT-te)</span></td><td>Então posso trazer para ele umas bruschettas.</td></tr>
+    <tr><td>9. Cosa vi porto da bere? <button class="audio-link" onclick="playAudio('Cosa vi porto da bere?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za vi ˈpɔr.to da ˈbe.re/</span><br><span class="pronuncia-guia">(CÓ-za vi PÓR-to da BÊ-re?)</span></td><td>O que trago para vocês beberem?</td></tr>
+    <tr><td>10. Per me, un'acqua naturale. A lei cosa porto? <button class="audio-link" onclick="playAudio('Per me, un\'acqua naturale. A lei cosa porto?')">🔊</button></td><td><span class="ipa">/per me uˈnak.kwa na.tuˈra.le a ˈlɛi ˈkɔ.za ˈpɔr.to/</span><br><span class="pronuncia-guia">(Per mé, u-NÁK-qua na-tu-RÁ-le. A léi CÓ-za PÓR-to?)</span></td><td>Para mim, uma água sem gás. Para ela, o que eu trago?</td></tr>
+    <tr><td>11. Le porto un bicchiere di vino rosso. <button class="audio-link" onclick="playAudio('Le porto un bicchiere di vino rosso.')">🔊</button></td><td><span class="ipa">/le ˈpɔr.to um bikˈkjɛ.re di ˈvi.no ˈros.so/</span><br><span class="pronuncia-guia">(Le PÓR-to um bi-QUIÉ-re di VÍ-no RÓS-so)</span></td><td>Trago-lhe (para ela) um copo de vinho tinto.</td></tr>
+    <tr><td>12. Scusi, mi può portare il conto? <button class="audio-link" onclick="playAudio('Scusi, mi può portare il conto?')">🔊</button></td><td><span class="ipa">/ˈsku.zi mi ˈpwɔ porˈta.re il ˈkon.to/</span><br><span class="pronuncia-guia">(SCÚ-zi, mi puó por-TÁ-re il CÔN-to?)</span></td><td>Com licença, pode me trazer a conta?</td></tr>
+    <tr><td>13. Certo, glielo porto subito. <button class="audio-link" onclick="playAudio('Certo, glielo porto subito.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to ˈʎɛ.lo ˈpɔr.to ˈsu.bi.to/</span><br><span class="pronuncia-guia">(TCHÉR-to, LHÉ-lo PÓR-to SÚ-bi-to)</span></td><td>Claro, a trago para o senhor imediatamente.</td></tr>
+    <tr><td>14. Ti è piaciuto il primo piatto? <button class="audio-link" onclick="playAudio('Ti è piaciuto il primo piatto?')">🔊</button></td><td><span class="ipa">/ti ɛ pjaˈtʃu.to il ˈpri.mo ˈpjat.to/</span><br><span class="pronuncia-guia">(Ti é pia-TCHÚ-to il PRÍ-mo PIÁT-to?)</span></td><td>Você gostou do primeiro prato?</td></tr>
+    <tr><td>15. Sì, mi è piaciuto moltissimo. <button class="audio-link" onclick="playAudio('Sì, mi è piaciuto moltissimo.')">🔊</button></td><td><span class="ipa">/ˈsi mi ɛ pjaˈtʃu.to molˈtis.si.mo/</span><br><span class="pronuncia-guia">(Sì, mi é pia-TCHÚ-to mol-TÍS-si-mo)</span></td><td>Sim, gostei muitíssimo.</td></tr>
+    <tr><td>16. E a voi, vi sono piaciuti i dolci? <button class="audio-link" onclick="playAudio('E a voi, vi sono piaciuti i dolci?')">🔊</button></td><td><span class="ipa">/e a ˈvoi vi ˈso.no pjaˈtʃu.ti i ˈdol.tʃi/</span><br><span class="pronuncia-guia">(E a vói, vi SÔ-no pia-TCHÚ-ti i DÓL-tchi?)</span></td><td>E vocês, gostaram das sobremesas?</td></tr>
+    <tr><td>17. Sì, ci sono piaciuti molto. <button class="audio-link" onclick="playAudio('Sì, ci sono piaciuti molto.')">🔊</button></td><td><span class="ipa">/ˈsi tʃi ˈso.no pjaˈtʃu.ti ˈmol.to/</span><br><span class="pronuncia-guia">(Sì, tchi SÔ-no pia-TCHÚ-ti MÓL-to)</span></td><td>Sim, nós gostamos muito.</td></tr>
+    <tr><td>18. Offro io stasera. <button class="audio-link" onclick="playAudio('Offro io stasera.')">🔊</button></td><td><span class="ipa">/ˈɔf.fro ˈi.o staˈse.ra/</span><br><span class="pronuncia-guia">(ÓF-fro Í-o sta-SÊ-ra)</span></td><td>Eu pago (ofereço) esta noite.</td></tr>
+    <tr><td>19. No, cosa dici! Offriamo noi. <button class="audio-link" onclick="playAudio('No, cosa dici! Offriamo noi.')">🔊</button></td><td><span class="ipa">/ˈnɔ ˈkɔ.za ˈdi.tʃi ofˈfrja.mo ˈnoi/</span><br><span class="pronuncia-guia">(Nó, CÓ-za DÍ-tchi! Of-FRIÁ-mo nói)</span></td><td>Não, que isso! Nós pagamos.</td></tr>
+    <tr><td>20. Ho detto ai miei amici di venire. <button class="audio-link" onclick="playAudio('Ho detto ai miei amici di venire.')">🔊</button></td><td><span class="ipa">/ɔ ˈdet.to ai ˈmjɛ.i aˈmi.tʃi di veˈni.re/</span><br><span class="pronuncia-guia">(Ó DÉT-to ái miêi a-MÍ-tchi di ve-NÍ-re)</span></td><td>Eu disse aos meus amigos para virem.</td></tr>
+    <tr><td>21. Cosa gli hai detto? <button class="audio-link" onclick="playAudio('Cosa gli hai detto?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za ʎi ˈai ˈdet.to/</span><br><span class="pronuncia-guia">(CÓ-za lhi ái DÉT-to?)</span></td><td>O que você disse a eles?</td></tr>
+    <tr><td>22. Gli ho detto che il ristorante è ottimo. <button class="audio-link" onclick="playAudio('Gli ho detto che il ristorante è ottimo.')">🔊</button></td><td><span class="ipa">/ʎi ɔ ˈdet.to ke il ri.stoˈran.te ɛ ˈɔt.ti.mo/</span><br><span class="pronuncia-guia">(Lhi ó DÉT-to ke il ris-to-RÁN-te é ÓT-ti-mo)</span></td><td>Eu disse a eles que o restaurante é ótimo.</td></tr>
+    <tr><td>23. Non le ho ancora telefonato. <button class="audio-link" onclick="playAudio('Non le ho ancora telefonato.')">🔊</button></td><td><span class="ipa">/non le ɔ anˈko.ra te.le.foˈna.to/</span><br><span class="pronuncia-guia">(Non le ó an-CÔ-ra te-le-fo-NÁ-to)</span></td><td>Eu ainda não telefonei para ela.</td></tr>
+    <tr><td>24. Vuoi che ti porti qualcosa? <button class="audio-link" onclick="playAudio('Vuoi che ti porti qualcosa?')">🔊</button></td><td><span class="ipa">/ˈvwɔi ke ti ˈpɔr.ti kwalˈkɔ.za/</span><br><span class="pronuncia-guia">(VUÓI ke ti PÓR-ti qual-CÓ-za?)</span></td><td>Você quer que eu te traga alguma coisa?</td></tr>
+    <tr><td>25. No, grazie, non mi serve niente. <button class="audio-link" onclick="playAudio('No, grazie, non mi serve niente.')">🔊</button></td><td><span class="ipa">/ˈnɔ ˈɡrat.tsje non mi ˈsɛr.ve ˈnjɛn.te/</span><br><span class="pronuncia-guia">(Nó, GRÁ-tsie, non mi SÉR-ve NIÊN-te)</span></td><td>Não, obrigado, não preciso de nada.</td></tr>
+    <tr><td>26. Il cameriere ci ha consigliato il vino della casa. <button class="audio-link" onclick="playAudio('Il cameriere ci ha consigliato il vino della casa.')">🔊</button></td><td><span class="ipa">/il ka.meˈrjɛ.re tʃi a kon.siʎˈʎa.to il ˈvi.no ˈdel.la ˈka.za/</span><br><span class="pronuncia-guia">(Il ca-me-RIÉ-re tchi á con-si-LHIÁ-to il VÍ-no DÉL-la KÁ-za)</span></td><td>O garçom nos recomendou o vinho da casa.</td></tr>
+    <tr><td>27. Vi hanno dato il resto giusto? <button class="audio-link" onclick="playAudio('Vi hanno dato il resto giusto?')">🔊</button></td><td><span class="ipa">/vi ˈan.no ˈda.to il ˈrɛ.sto ˈdʒu.sto/</span><br><span class="pronuncia-guia">(Vi ÁN-no DÁ-to il RÉS-to DJÚS-to?)</span></td><td>Eles deram a vocês o troco certo?</td></tr>
+    <tr><td>28. Sì, ci hanno dato dieci euro. <button class="audio-link" onclick="playAudio('Sì, ci hanno dato dieci euro.')">🔊</button></td><td><span class="ipa">/ˈsi tʃi ˈan.no ˈda.to ˈdjɛ.tʃi ˈɛu.ro/</span><br><span class="pronuncia-guia">(Sì, tchi ÁN-no DÁ-to DIÉ-tchi ÉU-ro)</span></td><td>Sim, eles nos deram dez euros.</td></tr>
+    <tr><td>29. Hai scritto a Marco? Gli hai detto l'orario? <button class="audio-link" onclick="playAudio('Hai scritto a Marco? Gli hai detto l\'orario?')">🔊</button></td><td><span class="ipa">/ˈai ˈskrit.to a ˈmar.ko ʎi ˈai ˈdet.to loˈra.rjo/</span><br><span class="pronuncia-guia">(Ái SCRÍT-to a MÁR-co? Lhi ái DÉT-to lo-RÁ-rio?)</span></td><td>Você escreveu para o Marco? Disse a ele o horário?</td></tr>
+    <tr><td>30. Certo, gli ho mandato un messaggio. <button class="audio-link" onclick="playAudio('Certo, gli ho mandato un messaggio.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to ʎi ɔ manˈda.to um mesˈsad.dʒo/</span><br><span class="pronuncia-guia">(TCHÉR-to, lhi ó man-DÁ-to um mes-SÁ-djo)</span></td><td>Claro, mandei uma mensagem para ele.</td></tr>
+    <tr><td>31. Se vedi Maria, le puoi dare questo libro? <button class="audio-link" onclick="playAudio('Se vedi Maria, le puoi dare questo libro?')">🔊</button></td><td><span class="ipa">/se ˈve.di maˈri.a le ˈpwɔi ˈda.re ˈkwe.sto ˈli.bro/</span><br><span class="pronuncia-guia">(Se VÊ-di Ma-RÍ-a, le puói DÁ-re QUÊS-to LÍ-bro?)</span></td><td>Se você vir a Maria, pode dar este livro a ela?</td></tr>
+    <tr><td>32. Non posso parlargli adesso, è occupato. <button class="audio-link" onclick="playAudio('Non posso parlargli adesso, è occupato.')">🔊</button></td><td><span class="ipa">/non ˈpɔs.so parˈlar.ʎi aˈdɛs.so ɛ ok.kuˈpa.to/</span><br><span class="pronuncia-guia">(Non PÓS-so par-LÁR-lhi a-DÉS-so, é ok-ku-PÁ-to)</span></td><td>Não posso falar com ele agora, ele está ocupado.</td></tr>
+    <tr><td>33. Che cosa ti ha regalato per il tuo compleanno? <button class="audio-link" onclick="playAudio('Che cosa ti ha regalato per il tuo compleanno?')">🔊</button></td><td><span class="ipa">/ke ˈkɔ.za ti a re.ɡaˈla.to per il ˈtu.o kom.pleˈan.no/</span><br><span class="pronuncia-guia">(Ke CÓ-za ti á re-ga-LÁ-to per il TÚ-o com-ple-ÁN-no?)</span></td><td>O que ele te deu de presente no seu aniversário?</td></tr>
+    <tr><td>34. Mi ha regalato un profumo. <button class="audio-link" onclick="playAudio('Mi ha regalato un profumo.')">🔊</button></td><td><span class="ipa">/mi a re.ɡaˈla.to um proˈfu.mo/</span><br><span class="pronuncia-guia">(Mi á re-ga-LÁ-to um pro-FÚ-mo)</span></td><td>Ele me deu um perfume.</td></tr>
+    <tr><td>35. Vi è piaciuta la cena? <button class="audio-link" onclick="playAudio('Vi è piaciuta la cena?')">🔊</button></td><td><span class="ipa">/vi ɛ pjaˈtʃu.ta la ˈtʃe.na/</span><br><span class="pronuncia-guia">(Vi é pia-TCHÚ-ta la TCHÊ-na?)</span></td><td>Vocês gostaram do jantar?</td></tr>
+    <tr><td>36. Sì, ci è piaciuta tantissimo. <button class="audio-link" onclick="playAudio('Sì, ci è piaciuta tantissimo.')">🔊</button></td><td><span class="ipa">/ˈsi tʃi ɛ pjaˈtʃu.ta tanˈtis.si.mo/</span><br><span class="pronuncia-guia">(Sì, tchi é pia-TCHÚ-ta tan-TÍS-si-mo)</span></td><td>Sim, nós gostamos muitíssimo.</td></tr>
+    <tr><td>37. Spiego loro come arrivare. <button class="audio-link" onclick="playAudio('Spiego loro come arrivare.')">🔊</button></td><td><span class="ipa">/ˈspjɛ.ɡo ˈlo.ro ˈko.me ar.riˈva.re/</span><br><span class="pronuncia-guia">(SPIÉ-go LÔ-ro CÔ-me ar-ri-VÁ-re)</span></td><td>Eu explico a eles como chegar.</td></tr>
+    <tr><td>38. Puoi passarmi il sale? <button class="audio-link" onclick="playAudio('Puoi passarmi il sale?')">🔊</button></td><td><span class="ipa">/ˈpwɔi pasˈsar.mi il ˈsa.le/</span><br><span class="pronuncia-guia">(PUÓI pas-SÁR-mi il SÁ-le?)</span></td><td>Pode me passar o sal?</td></tr>
+    <tr><td>39. Scusi, ci porta un'altra bottiglia d'acqua? <button class="audio-link" onclick="playAudio('Scusi, ci porta un\'altra bottiglia d\'acqua?')">🔊</button></td><td><span class="ipa">/ˈsku.zi tʃi ˈpɔr.ta uˈnal.tra botˈtiʎ.ʎa ˈdak.kwa/</span><br><span class="pronuncia-guia">(SCÚ-zi, tchi PÓR-ta u-NÁL-tra bot-TÍ-lha DÁK-qua?)</span></td><td>Com licença, o senhor nos traz outra garrafa de água?</td></tr>
+    <tr><td>40. Le ho già detto che non abbiamo più posti. <button class="audio-link" onclick="playAudio('Le ho già detto che non abbiamo più posti.')">🔊</button></td><td><span class="ipa">/le ɔ ˈdʒa ˈdet.to ke non abˈbja.mo ˈpju ˈpɔ.sti/</span><br><span class="pronuncia-guia">(Le ó djá DÉT-to ke non ab-BIÁ-mo piú PÓS-ti)</span></td><td>Eu já disse à senhora que não temos mais lugares.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: La Trattoria</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Quando vai in Italia, non puoi non provare una cena in una "trattoria". È diversa da un ristorante elegante. La trattoria è un locale più semplice, spesso a gestione familiare, dove l'atmosfera è calda e informale. Appena entri, il proprietario ti accoglie con un sorriso. Di solito non c'è un menù molto lungo, perché si cucina quello che è fresco e di stagione. Il cameriere ti spiega i piatti del giorno e ti consiglia il vino della casa. La cucina è quella "della nonna", genuina e abbondante. Mentre aspetti, ti portano del pane fatto in casa. Agli italiani piace molto chiacchierare a tavola. Spesso, il proprietario passa tra i tavoli e chiede agli ospiti: "Vi è piaciuto?". Alla fine della cena, a volte ti offrono un amaro o un limoncello. È un'esperienza che ti fa sentire parte della famiglia.
+</p>
+<p><strong>Pergunta:</strong> Qual é a principal característica de uma "trattoria" descrita no texto?</p>
+<ol type="A">
+  <li>È un ristorante molto formale con un menù internazionale.</li>
+  <li>È un locale semplice, familiar, com comida caseira e uma atmosfera acolhedora.</li>
+  <li>È un tipo di fast food dove si mangia rapidamente e in silenzio.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Complete com o pronome indireto correto: "Cosa _________ (a te) ha detto?"</li>
+    <li>Substitua a parte em negrito pelo pronome: "Ho telefonato <strong>a Maria</strong>." -> "_________ ho telefonato."</li>
+    <li>Complete com o pronome indireto correto: "Il cameriere _________ (a noi) porta il conto."</li>
+    <li>Traduza para o italiano: "Eu dou o livro para ele."</li>
+    <li>Complete com o pronome indireto correto: "Domani _________ (a voi) spiego tutto."</li>
+    <li>Substitua a parte em negrito pelo pronome: "Voglio parlare <strong>a Marco</strong>." -> "_________ voglio parlare."</li>
+    <li>Traduza para o italiano: "A senhora gosta deste prato?" (formal)</li>
+    <li>Complete com o pronome indireto correto: "I bambini sono felici. _________ (a loro) piace la sorpresa."</li>
+    <li>Traduza para o italiano: "Você me empresta sua caneta?"</li>
+    <li>Substitua a parte em negrito pelo pronome: "Ho scritto <strong>ai miei genitori</strong>." -> "_________ ho scritto una lunga lettera."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `SC` (+e, +i)</h4>
+  <p>Como vimos na aula 16, o som de `sce` e `sci` é como o nosso "xe" e "xi". É um som suave e "chiado". Este som aparece em muitas palavras relacionadas à comida e a ações.</p>
+  <p>Pratique a diferença entre o som suave e o som duro (sk) que vimos anteriormente.</p>
+  <ul>
+    <li>Som Suave (SH): pe<strong>sce</strong> (PÊ-she - peixe), pro<strong>sci</strong>utto (pro-SHÚT-to - presunto), cono<strong>sce</strong>re (co-nô-SHE-re - conhecer), u<strong>sci</strong>re (u-SHÍ-re - sair).</li>
+    <li>Som Duro (SK): bru<strong>sche</strong>tta (brus-KÉT-ta), pe<strong>sca</strong> (PÊS-ca - pesca), ma<strong>sche</strong>ra (MÁS-ke-ra - máscara).</li>
+  </ul>
+   <p>Lembre-se: o 'h' depois de 'sc' sempre endurece o som, transformando 'sh' em 'sk' antes de 'e' ou 'i'.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Coperto e la Mancia</h4>
+  <p>Ao receber a conta (<em>il conto</em>) em um restaurante italiano, você notará uma taxa chamada <strong>"il coperto"</strong>. Não é a gorjeta! O "coperto" é uma taxa fixa por pessoa que cobre o custo do pão, dos grissini, do azeite e do serviço de mesa (toalha, talheres, etc.). É uma prática legal e muito comum. A gorjeta (<strong>la mancia</strong>) não é obrigatória como em outros países. Se o serviço foi excelente, é gentil deixar um ou dois euros por pessoa na mesa, mas ninguém ficará ofendido se você não o fizer. Deixar uma gorjeta grande (como 15-20%) é considerado um gesto de turista.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O vocabulário do <strong>restaurante</strong> é essencial para uma das experiências mais importantes na Itália.</li>
+  <li>Os <strong>pronomes indiretos</strong> (<em>mi, ti, gli, le, ci, vi, gli/loro</em>) substituem o objeto que responde a "a quem?" ou "para quem?".</li>
+  <li>Eles geralmente vêm <strong>antes</strong> do verbo conjugado (ex: <em>ti porto il menù</em>).</li>
+  <li>A forma <strong>loro</strong> é a única que vem <strong>depois</strong> do verbo (ex: <em>porto loro il menù</em>), mas <strong>gli</strong> é mais comum na fala para o plural.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Imagine que você está em um restaurante com um amigo. Escreva um mini-diálogo de 4 linhas. Na sua fala, pergunte ao seu amigo o que ele quer e ofereça algo. Na fala do seu amigo, ele responde e te pergunta algo. Use pelo menos 4 pronomes indiretos diferentes. Exemplo: <em>"Cosa prendi? Ti offro io da bere." "Grazie! Prendo un'aranciata. Il cameriere ci porta il pane?"</em>. <em>Buon appetito!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (È un locale semplice, familiar, com comida caseira e uma atmosfera acolhedora.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>ti</li>
+    <li>Le</li>
+    <li>ci</li>
+    <li>Gli do il libro. / Do il libro a lui.</li>
+    <li>vi</li>
+    <li>Gli</li>
+    <li>Le piace questo piatto?</li>
+    <li>gli (ou A loro)</li>
+    <li>Mi presti la tua penna?</li>
+    <li>Gli</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
